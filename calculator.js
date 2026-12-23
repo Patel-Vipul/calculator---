@@ -1,5 +1,7 @@
 "use strict";
 
+console.log("Calculator started");
+
 const symbols = { "+": "+", "-": "−", "*": "×", "/": "÷" };
 const patterns = {
   "0": "abcdef", "1": "bc", "2": "abdeg", "3": "abcdg", "4": "bcfg",
@@ -155,3 +157,6 @@ document.addEventListener("keydown", (event) => {
 });
 
 render();
+
+
+console.log("Calculator finished rendering");
